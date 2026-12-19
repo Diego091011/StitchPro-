@@ -2,7 +2,7 @@ import { ic } from './icons.js';
 
 /** Añade iconos a botones según su atributo data-* (sin tocar el HTML de cada página). */
 const MAP = [
-  ['[data-edit]', 'edit'], ['[data-del],[data-delp],[data-delcat]', 'trash'], ['[data-pay]', 'money'], ['[data-rec],[data-ficha]', 'print'],
+  ['[data-edit]', 'edit'], ['[data-del],[data-delp],[data-delcat]', 'trash'], ['[data-pay]', 'money'], ['[data-rec]', 'print'],
   ['[data-calc]', 'ruler'], ['[data-stock]', 'plus'], ['[data-ver]', 'eye'], ['[data-dup]', 'layers'],
   ['#new', 'plus'], ['#cats-btn', 'tag'], ['#export', 'download'], ['#madd,#e-add,#dq-addbtn', 'plus'], ['a[href*="wa.me"]', 'chat'],
 ];
